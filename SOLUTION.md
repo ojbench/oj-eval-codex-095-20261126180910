@@ -33,3 +33,6 @@ g++ -std=c++11 -Wall -Wextra -Wpedantic -fsanitize=address,undefined \
 - 879561: Compile Error (0/100). The Git submission endpoint treated the URL
   itself as header source. Added `--code-file` to the client to submit the
   header using the problem's supported `cpp` language.
+- 879562: Accepted, 100/100, all ten test points passed, including the five
+  memory-management tests. Submitted the unchanged `src.hpp` directly.
+  Two of the five allowed attempts were used.
