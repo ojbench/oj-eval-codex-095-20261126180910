@@ -27,3 +27,9 @@ g++ -std=c++11 -Wall -Wextra -Wpedantic -fsanitize=address,undefined \
     -fno-elide-constructors -g -I. tests/test.cpp -o /tmp/problem095_test
 /tmp/problem095_test
 ```
+
+## Submissions
+
+- 879561: Compile Error (0/100). The Git submission endpoint treated the URL
+  itself as header source. Added `--code-file` to the client to submit the
+  header using the problem's supported `cpp` language.
